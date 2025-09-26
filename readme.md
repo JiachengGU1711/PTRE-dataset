@@ -15,7 +15,7 @@ The dataset is designed for **multi-trait scoring of Chinese pre-service teacher
 - **Essay**  
   Original reflective essay written by the pre-service teachers.
 
-- **Subject**  
+- **Major**  
   The academic major of the pre-service teacher, including:  
   *Chinese Language and Literature, English, Mathematics, History, Ideological and Political Education, Computer Science, Educational Technology, Chemistry, Music and Arts.*
 
