@@ -1,7 +1,7 @@
 # PTRE Dataset
 
 This repository provides the **PTRE dataset**, introduced in the work  
-*A Topic-Driven Mixture of Low-Rank Adaptation Experts for Multi-Trait Scoring of Teachers’ Reflective Essays*.
+*A Topic-Driven Mixture of Experts with low-Rank Adaption for Multi-Trait Scoring of Teachers’ Reflective Essays*.
 
 The dataset is designed for **multi-trait scoring of Chinese pre-service teachers’ reflective essays**, annotated with **4 content-oriented traits**.
 
